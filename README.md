@@ -1,2 +1,49 @@
-# taichung-office-restaurant-shortlist
-台中辦公室周邊餐廳口袋名單
+# 台中辦公室周邊餐廳口袋名單
+
+午餐、聚餐的口袋名單，歡迎開 PR 補充。點店名會開啟 Google Maps。
+
+## 火鍋
+
+- [和牛涮](https://www.google.com/maps/search/?api=1&query=和牛涮)
+- [湯棧](https://www.google.com/maps/search/?api=1&query=湯棧)
+- [輕井澤南屯店](https://www.google.com/maps/search/?api=1&query=輕井澤南屯店)
+
+## 燒肉
+
+- [大股燒肉南屯店](https://www.google.com/maps/search/?api=1&query=大股燒肉南屯店)
+
+## 便當
+
+- [金大元南屯店](https://www.google.com/maps/search/?api=1&query=金大元南屯店)
+
+## 麵類
+
+- [太初麵食](https://www.google.com/maps/search/?api=1&query=太初麵食)
+- [條條有理](https://www.google.com/maps/search/?api=1&query=條條有理)
+- [鮮道口福牛肉麵](https://www.google.com/maps/search/?api=1&query=鮮道口福牛肉麵)
+- [好桿度麵食館](https://www.google.com/maps/search/?api=1&query=好桿度麵食館)
+
+## 壽司
+
+- [藏壽司文心秀泰店](https://www.google.com/maps/search/?api=1&query=藏壽司文心秀泰店)
+- [壽司郎文心店（文心秀泰）](https://www.google.com/maps/search/?api=1&query=壽司郎文心店)
+- [大漁まぐろ壽司（大墩）](https://www.google.com/maps/search/?api=1&query=大漁まぐろ壽司)
+
+## 日式
+
+- [小森湯咖哩](https://maps.app.goo.gl/UmD76pqkw99U242s5)
+- [一鷺串燒居酒屋 台中南屯店](https://www.google.com/maps/search/?api=1&query=一鷺串燒居酒屋台中南屯店)
+
+## 中式／熱炒
+
+- [荔兹櫻桃鴨](https://maps.app.goo.gl/rzavD1ghr7XApKkeA)
+- [客家婆莊](https://maps.app.goo.gl/GEXMWoudeFDrSGNW7)
+- [品虹橋滬川美饌旗艦店](https://www.google.com/maps/search/?api=1&query=品虹橋滬川美饌旗艦店)
+- [鴨片館](https://www.google.com/maps/search/?api=1&query=鴨片館)
+- [千味海鮮](https://www.google.com/maps/search/?api=1&query=千味海鮮)
+- [醉鴛鴦（熱炒）](https://www.google.com/maps/search/?api=1&query=醉鴛鴦熱炒)
+
+## 異國料理
+
+- [延南家韓式豬肉湯飯雪濃湯 大墩店](https://www.google.com/maps/search/?api=1&query=延南家韓式豬肉湯飯雪濃湯大墩店)
+- [新馬小廚海南雞飯南屯總店](https://www.google.com/maps/search/?api=1&query=新馬小廚海南雞飯南屯總店)
