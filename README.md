@@ -4,30 +4,30 @@
 
 ## 火鍋
 
-- [和牛涮](https://www.google.com/maps/search/?api=1&query=和牛涮)
-- [湯棧](https://www.google.com/maps/search/?api=1&query=湯棧)
-- [輕井澤南屯店](https://www.google.com/maps/search/?api=1&query=輕井澤南屯店)
+- [和牛涮 台中五權西店](https://www.google.com/maps/search/?api=1&query=和牛涮台中五權西店)
+- [湯棧 公益店](https://www.google.com/maps/search/?api=1&query=湯棧公益店)
+- [輕井澤鍋物 文心南二店](https://www.google.com/maps/search/?api=1&query=輕井澤鍋物文心南二店)
 
 ## 燒肉
 
-- [大股燒肉南屯店](https://www.google.com/maps/search/?api=1&query=大股燒肉南屯店)
+- [大股熟成燒肉專門 台中南屯店](https://www.google.com/maps/search/?api=1&query=大股熟成燒肉專門台中南屯店)
 
 ## 便當
 
-- [金大元南屯店](https://www.google.com/maps/search/?api=1&query=金大元南屯店)
+- [金大元便當 南屯店](https://www.google.com/maps/search/?api=1&query=金大元便當南屯店)
 
 ## 麵類
 
-- [太初麵食](https://www.google.com/maps/search/?api=1&query=太初麵食)
-- [條條有理](https://www.google.com/maps/search/?api=1&query=條條有理)
+- [太初麵食-公益店](https://www.google.com/maps/search/?api=1&query=太初麵食公益店)
+- [條條有理](https://www.google.com/maps/search/?api=1&query=條條有理大墩十一街)
 - [鮮道口福牛肉麵](https://www.google.com/maps/search/?api=1&query=鮮道口福牛肉麵)
 - [好桿度麵食館](https://www.google.com/maps/search/?api=1&query=好桿度麵食館)
 
 ## 壽司
 
-- [藏壽司文心秀泰店](https://www.google.com/maps/search/?api=1&query=藏壽司文心秀泰店)
-- [壽司郎文心店（文心秀泰）](https://www.google.com/maps/search/?api=1&query=壽司郎文心店)
-- [大漁まぐろ壽司（大墩）](https://www.google.com/maps/search/?api=1&query=大漁まぐろ壽司)
+- [くら寿司 藏壽司 台中文心秀泰店](https://www.google.com/maps/search/?api=1&query=藏壽司台中文心秀泰店)
+- [スシロー壽司郎 台中文心店](https://www.google.com/maps/search/?api=1&query=壽司郎台中文心店)
+- [大漁まぐろ壽司](https://www.google.com/maps/search/?api=1&query=大漁まぐろ壽司文心南二路)
 
 ## 日式
 
@@ -39,9 +39,9 @@
 - [荔兹櫻桃鴨](https://maps.app.goo.gl/rzavD1ghr7XApKkeA)
 - [客家婆莊](https://maps.app.goo.gl/GEXMWoudeFDrSGNW7)
 - [品虹橋滬川美饌旗艦店](https://www.google.com/maps/search/?api=1&query=品虹橋滬川美饌旗艦店)
-- [鴨片館](https://www.google.com/maps/search/?api=1&query=鴨片館)
-- [千味海鮮](https://www.google.com/maps/search/?api=1&query=千味海鮮)
-- [醉鴛鴦（熱炒）](https://www.google.com/maps/search/?api=1&query=醉鴛鴦熱炒)
+- [鴨片館](https://www.google.com/maps/search/?api=1&query=鴨片館文心南三路)
+- [千味海鮮](https://www.google.com/maps/search/?api=1&query=千味海鮮文心南五路)
+- [醉鴛鴦花園廣場](https://www.google.com/maps/search/?api=1&query=醉鴛鴦花園廣場)
 
 ## 異國料理
 
